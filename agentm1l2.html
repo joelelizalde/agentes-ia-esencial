@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El bucle del agente · Agentes de IA</title>
+<meta name="description" content="Casi todos los agentes, desde un asistente de correo hasta un sistema que investiga durante horas, comparten un mismo esqueleto: observar, decidir, actuar y…">
+<meta name="theme-color" content="#f4f2f7">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/curso.css">
+<script>(function(){try{var t=localStorage.getItem('agent_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+</head>
+<body class="is-lesson">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<aside class="sidebar" id="sidebar" aria-label="Temario del curso">
+<a class="brand" href="index.html">
+  <span class="brand-mark">AGENT</span>
+  <span class="brand-text"><strong>Agentes de IA</strong><span>Diseñar, construir y operar sistemas que actúan · Edición esencial</span></span>
+</a>
+<div class="side-progress"><div class="side-progress-top"><svg class="ring" viewBox="0 0 46 46" aria-hidden="true"><circle class="ring-bg" cx="23" cy="23" r="18"></circle><circle class="ring-fg" data-ring cx="23" cy="23" r="18"></circle></svg><div class="side-progress-text"><strong><span data-done-count>0</span> de 28 pasos</strong><span>Tu avance</span></div></div></div>
+<nav class="side-nav"><div class="nav-label">Temario · 7 módulos</div>
+<details class="mod" data-module="01" open data-current="true">
+<summary>
+  <span class="mod-num">01</span>
+  <span class="mod-name">Qué es un agente</span>
+  <span class="mod-count" data-modcount="01">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="01"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="agentm1l1" href="agentm1l1.html"><span class="ln">01.1</span><span class="lt">Del programa al agente</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link is-current" data-lesson="agentm1l2" href="agentm1l2.html" aria-current="page"><span class="ln">01.2</span><span class="lt">El bucle del agente</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm1l3" href="agentm1l3.html"><span class="ln">01.3</span><span class="lt">Cuándo merece la pena un agente</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="agentm1q" href="agentm1q.html"><span class="ln">01.4</span><span class="lt">Cierre del módulo 01</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="02">
+<summary>
+  <span class="mod-num">02</span>
+  <span class="mod-name">Diseñar el sistema</span>
+  <span class="mod-count" data-modcount="02">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="02"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="agentm2l1" href="agentm2l1.html"><span class="ln">02.1</span><span class="lt">Del caso de uso al alcance</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm2l2" href="agentm2l2.html"><span class="ln">02.2</span><span class="lt">Arquitectura de un sistema agéntico</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm2l3" href="agentm2l3.html"><span class="ln">02.3</span><span class="lt">Decisiones y compensaciones</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="agentm2q" href="agentm2q.html"><span class="ln">02.4</span><span class="lt">Cierre del módulo 02</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="03">
+<summary>
+  <span class="mod-num">03</span>
+  <span class="mod-name">Experiencia de usuario</span>
+  <span class="mod-count" data-modcount="03">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="03"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="agentm3l1" href="agentm3l1.html"><span class="ln">03.1</span><span class="lt">Interacción y modalidades</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm3l2" href="agentm3l2.html"><span class="ln">03.2</span><span class="lt">Confianza, transparencia y control</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm3l3" href="agentm3l3.html"><span class="ln">03.3</span><span class="lt">Fallos, continuidad y escalado</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="agentm3q" href="agentm3q.html"><span class="ln">03.4</span><span class="lt">Cierre del módulo 03</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="04">
+<summary>
+  <span class="mod-num">04</span>
+  <span class="mod-name">Habilidades y herramientas</span>
+  <span class="mod-count" data-modcount="04">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="04"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="agentm4l1" href="agentm4l1.html"><span class="ln">04.1</span><span class="lt">Qué es una habilidad</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm4l2" href="agentm4l2.html"><span class="ln">04.2</span><span class="lt">Diseñar herramientas para el modelo</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm4l3" href="agentm4l3.html"><span class="ln">04.3</span><span class="lt">Integrar el mundo real</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="agentm4q" href="agentm4q.html"><span class="ln">04.4</span><span class="lt">Cierre del módulo 04</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="05">
+<summary>
+  <span class="mod-num">05</span>
+  <span class="mod-name">Orquestación</span>
+  <span class="mod-count" data-modcount="05">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="05"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="agentm5l1" href="agentm5l1.html"><span class="ln">05.1</span><span class="lt">Planificar y descomponer</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm5l2" href="agentm5l2.html"><span class="ln">05.2</span><span class="lt">Enrutar y controlar el flujo</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm5l3" href="agentm5l3.html"><span class="ln">05.3</span><span class="lt">Robustez, coste y latencia</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="agentm5q" href="agentm5q.html"><span class="ln">05.4</span><span class="lt">Cierre del módulo 05</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="06">
+<summary>
+  <span class="mod-num">06</span>
+  <span class="mod-name">Conocimiento y memoria</span>
+  <span class="mod-count" data-modcount="06">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="06"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="agentm6l1" href="agentm6l1.html"><span class="ln">06.1</span><span class="lt">Contexto y recuperación</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm6l2" href="agentm6l2.html"><span class="ln">06.2</span><span class="lt">Memoria de trabajo y de largo plazo</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm6l3" href="agentm6l3.html"><span class="ln">06.3</span><span class="lt">Conocimiento fiable</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="agentm6q" href="agentm6q.html"><span class="ln">06.4</span><span class="lt">Cierre del módulo 06</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+<details class="mod" data-module="07">
+<summary>
+  <span class="mod-num">07</span>
+  <span class="mod-name">Aprender y escalar</span>
+  <span class="mod-count" data-modcount="07">0/4</span>
+  <span class="mod-bar" aria-hidden="true"><i data-modbar="07"></i></span>
+</summary>
+<ol class="lessons">
+<li><a class="lesson-link" data-lesson="agentm7l1" href="agentm7l1.html"><span class="ln">07.1</span><span class="lt">Aprender del uso</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm7l2" href="agentm7l2.html"><span class="ln">07.2</span><span class="lt">De un agente a muchos</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link" data-lesson="agentm7l3" href="agentm7l3.html"><span class="ln">07.3</span><span class="lt">Llevar agentes a producción</span><span class="dot" aria-hidden="true"></span></a></li>
+<li><a class="lesson-link quiz" data-lesson="agentm7q" href="agentm7q.html"><span class="ln">07.4</span><span class="lt">Cierre del módulo 07</span><span class="dot" aria-hidden="true"></span></a></li>
+</ol></details>
+</nav>
+<div class="side-foot"><a href="glosario.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"></path><path d="M4 5.5v16"></path></svg> Glosario</a><a href="progreso.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"></path></svg> Mi progreso</a><a href="Agentes-IA-Esencial.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"></path></svg> Manual en PDF</a><div class="edition">AGENT · 2025</div></div>
+</aside>
+<div class="overlay" data-overlay></div><main class="main" id="contenido">
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-label="Abrir el temario" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+  <nav class="crumbs" aria-label="Migas de pan"><a href="index.html">Curso</a><span class="sep">/</span><span>Módulo 01</span><span class="sep">/</span><strong>El bucle del agente</strong></nav>
+  <div class="top-actions">
+    <button class="search-btn" type="button" data-search-open aria-label="Buscar en el curso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg><span>Buscar</span><kbd>⌘K</kbd></button>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Cambiar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"></path></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button>
+  </div>
+  <div class="readbar" data-readbar></div>
+</header>
+<div class="lesson-wrap">
+  <article class="lesson">
+    <header>
+  <div class="kicker">Módulo 01 · Lección 2 de 3</div>
+  <h1>El bucle del agente</h1>
+  <div class="lesson-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 1.8"></path></svg> 11 min de lectura</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5Z"></path><path d="M4 5.5v16M8 7h8M8 11h6"></path></svg> 767 palabras</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="4" y="4" width="6" height="6" rx="1"></rect><rect x="14" y="4" width="6" height="6" rx="1"></rect><rect x="4" y="14" width="6" height="6" rx="1"></rect><rect x="14" y="14" width="6" height="6" rx="1"></rect></svg> 3 apartados</span></div>
+</header>
+    <div class="brief">
+  <div class="brief-k">En esta lección</div>
+  <div><ul><li>Observar es seleccionar y ordenar contexto, no volcar todo lo disponible</li><li>Decidir exige objetivo observable, opciones claras y criterios de parada</li><li>La propuesta del modelo se separa del permiso que concede el sistema</li><li>Actuar incluye comprobar el efecto y decidir si el bucle continúa</li></ul><p>Lee de principio a fin; al terminar, el botón inferior te lleva directo a la siguiente lección.</p></div>
+</div>
+<div class="prose">
+<p class="lead">Casi todos los agentes, desde un asistente de correo hasta un sistema que investiga durante horas, comparten un mismo esqueleto: observar, decidir, actuar y comprobar. La calidad del sistema depende menos de la sofisticación del modelo que de cómo se implementa cada una de esas cuatro fases y de qué ocurre cuando una falla.</p>
+<figure class="diagram"><svg viewBox="0 0 840 170" role="img" aria-label="Diagrama de bucle de entrenamiento"><circle cx="420" cy="85" r="30" fill="none" stroke="#BFC5CF" stroke-width="1.2" stroke-dasharray="3 4"/><text x="420" y="82" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#6D7480" text-anchor="middle" letter-spacing="1">ITERA</text><text x="420" y="94" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#6D7480" text-anchor="middle" letter-spacing="1">CIÓN</text><rect x="332.0" y="7.0" width="176" height="42" rx="9" fill="#FDFDFB" stroke="#5B4B8A" stroke-width="1.8"/><text x="420" y="32.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#14171C" text-anchor="middle">Observar</text><rect x="580.0" y="64.0" width="176" height="42" rx="9" fill="#FDFDFB" stroke="#BFC5CF" stroke-width="1.3"/><text x="668" y="89.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#14171C" text-anchor="middle">Planificar</text><rect x="332.0" y="121.0" width="176" height="42" rx="9" fill="#FDFDFB" stroke="#BFC5CF" stroke-width="1.3"/><text x="420" y="146.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#14171C" text-anchor="middle">Actuar</text><rect x="84.0" y="64.0" width="176" height="42" rx="9" fill="#FDFDFB" stroke="#BFC5CF" stroke-width="1.3"/><text x="172" y="89.5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#14171C" text-anchor="middle">Comprobar</text><defs><marker id="lp-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6D7480"/></marker></defs><line x1="512" y1="38" x2="578" y2="62" stroke="#6D7480" stroke-width="1.7" marker-end="url(#lp-arrow)"/><line x1="656" y1="110" x2="514" y2="138" stroke="#6D7480" stroke-width="1.7" marker-end="url(#lp-arrow)"/><line x1="328" y1="138" x2="266" y2="110" stroke="#6D7480" stroke-width="1.7" marker-end="url(#lp-arrow)"/><line x1="188" y1="62" x2="326" y2="38" stroke="#6D7480" stroke-width="1.7" marker-end="url(#lp-arrow)"/></svg><figcaption>El bucle no termina cuando el modelo deja de escribir: termina cuando el objetivo se cumple, se agota el presupuesto o una persona decide detenerlo.</figcaption></figure>
+<h2 id="observar-y-construir-contexto">Observar y construir contexto</h2>
+<p>El agente solo puede decidir con la información que tiene delante. Observar significa reunir la petición del usuario, el estado de la tarea, los resultados de pasos anteriores y los datos externos relevantes. Esa mezcla es el contexto, y su calidad determina la calidad de la decisión. Un agente brillante con contexto pobre tomará decisiones plausibles pero equivocadas.</p>
+<p>Construir contexto no es volcar todo lo disponible. La ventana del modelo es finita y la información irrelevante compite con la útil. Un buen agente selecciona, resume y ordena: qué instrucciones son prioritarias, qué resultados de herramientas merecen conservarse y qué parte del historial puede comprimirse sin perder significado. También marca la procedencia de cada dato para poder citarlo después.</p>
+<p>La observación incluye el entorno, no solo el texto. Si el agente opera sobre un CRM, necesita saber qué registro está abierto; si trabaja con archivos, qué versión es la vigente; si espera una aprobación, quién la otorgó. Ignorar el estado externo produce acciones correctas en el papel pero desastrosas en la práctica, como enviar un correo a la persona equivocada porque el contexto decía «el último contacto».</p>
+<h2 id="decidir-y-planificar">Decidir y planificar</h2>
+<p>Decidir es elegir el siguiente paso. A veces basta con seleccionar una herramienta; otras veces hace falta un plan de varios movimientos. Los agentes modernos combinan ambas cosas: construyen un plan aproximado y lo ajustan después de cada acción. Esa mezcla de planificación y reacción es lo que les permite operar en entornos donde la información llega por etapas.</p>
+<p>La decisión tiene tres ingredientes: el objetivo, las opciones disponibles y los criterios de parada. Sin un objetivo observable, el agente no sabe cuándo ha terminado. Sin un catálogo claro de opciones, inventa herramientas o usa la que tiene más a mano. Sin criterios de parada, puede repetir pasos indefinidamente o detenerse demasiado pronto. Escribir esos tres elementos es más útil que añadir páginas de instrucciones.</p>
+<p>El razonamiento del modelo no es una garantía de corrección. Puede justificar una acción equivocada con una explicación impecable. Por eso la decisión debe contrastarse con reglas externas: ¿la herramienta existe?, ¿los argumentos son válidos?, ¿la acción está permitida para este usuario? El agente propone; el sistema verifica. Esa separación entre propuesta y permiso es una de las defensas más eficaces.</p>
+<h2 id="actuar-comprobar-y-volver-a-empezar">Actuar, comprobar y volver a empezar</h2>
+<p>Actuar es donde el agente deja de ser texto y produce efectos. Una acción puede ser una consulta sin consecuencias o una escritura irreversible. La diferencia importa: leer un pedido es barato y reversible; cancelarlo, no. El diseño debe clasificar las acciones por riesgo y aplicar controles distintos a cada clase, desde ejecución directa hasta confirmación explícita o prohibición.</p>
+<p>Después de actuar hay que comprobar. La comprobación puede ser automática —validar que la API devolvió 200, que el importe coincide, que el archivo existe— o semántica —verificar que la respuesta satisface la petición—. Sin esta fase, el agente encadena acciones sobre suposiciones y propaga un error inicial hasta el final. Un bucle que no comprueba no es autónomo: es imprudente.</p>
+<p>El ciclo se repite hasta que se cumple una condición de salida. Esas condiciones deben ser explícitas: objetivo alcanzado, presupuesto agotado, error irrecuperable, aprobación pendiente o intervención humana. Un agente sin condiciones de salida claras no es más inteligente: es más difícil de detener, de auditar y de costear.</p>
+<aside class="lesson-extra keypoints"><h2 id="ideas-clave">Ideas clave</h2><ul><li>Diseña el contexto como una selección editorial, no como un vertedero de datos.</li><li>Define el objetivo en términos observables y el criterio de parada antes de escribir el prompt.</li><li>Clasifica las acciones por riesgo y aplica controles proporcionales.</li><li>Comprueba el efecto de cada acción; no asumas que la llamada salió bien.</li><li>Todo bucle necesita un límite de pasos, tiempo o coste.</li></ul></aside>
+<aside class="lesson-extra example"><h2 id="caso">Caso concreto</h2><p>Un agente de soporte recibe un ticket, consulta el historial del cliente, busca la política de devoluciones y redacta una respuesta. En la primera versión, el bucle termina cuando el modelo deja de generar texto. Un cliente recibe una promesa de reembolso que la política no permite. El equipo añade una comprobación: antes de enviar, el agente debe citar la cláusula exacta y un validador verifica que la cita existe. El bucle ahora termina con evidencia, no con una impresión.</p></aside>
+<aside class="lesson-extra caution"><h2 id="cuidado">Cuidado</h2><p>Más iteraciones no significan mejor resultado. Un agente que repite la misma consulta con palabras distintas está gastando presupuesto sin aprender nada; detecta la repetición y cambia de estrategia o detente.</p></aside>
+</div>
+    <section class="finish">
+  <div class="eyebrow">Siguiente lección</div>
+  <h2>Cuándo merece la pena un agente</h2>
+  <p>Continúa la lectura sin volver al índice. También puedes usar la flecha → del teclado.</p>
+  <div class="finish-actions">
+    <a class="btn btn-cream" href="agentm1l3.html" data-complete-link="agentm1l2">Completar y seguir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    <a class="quiet" href="agentm1l3.html">Saltar sin completar</a>
+  </div>
+  <div class="finish-prev"><a href="agentm1l1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg> Anterior: Del programa al agente</a></div>
+</section>
+  </article>
+<aside class="toc" aria-label="En esta página"><div class="toc-label">En esta página</div><a href="#observar-y-construir-contexto">Observar y construir contexto</a><a href="#decidir-y-planificar">Decidir y planificar</a><a href="#actuar-comprobar-y-volver-a-empezar">Actuar, comprobar y volver a empezar</a><a href="#ideas-clave">Ideas clave</a><a href="#caso">Caso concreto</a><a href="#cuidado">Cuidado</a></aside>
+</div>
+</main>
+<nav class="dock" aria-label="Navegación entre lecciones">
+  <a class="dock-btn" href="agentm1l1.html" aria-label="Lección anterior: Del programa al agente" title="Anterior (←)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg></a>
+  <div class="dock-mid"><span>Paso 2 / 28</span><i><b data-dockbar></b></i></div>
+  <a class="dock-next" href="agentm1l3.html" title="Siguiente (→)">Siguiente <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</nav>
+<div class="searchbox" data-search role="dialog" aria-modal="true" aria-label="Buscar en el curso">
+  <div class="search-panel">
+    <div class="search-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg><input class="search-input" type="search" placeholder="Busca una lección o un tema…" aria-label="Buscar una lección o un tema" autocomplete="off"><button class="search-close" type="button" data-search-close>ESC</button></div>
+    <div class="search-results"></div>
+    <div class="sr-hint"><span>↑ ↓ para navegar · Enter para abrir</span><span>Esc para cerrar</span></div>
+  </div>
+</div>
+<div class="toast" data-toast role="status" aria-live="polite"></div>
+<script>window.AGENT={"total":28,"current":"agentm1l2","next":{"title":"Cuándo merece la pena un agente","href":"agentm1l3.html"},"prev":{"title":"Del programa al agente","href":"agentm1l1.html"},"modules":[{"num":"01","title":"Qué es un agente","lessons":[{"id":"agentm1l1","num":1,"lnum":1,"title":"Del programa al agente","href":"agentm1l1.html","kind":"lesson","search":"agente autonomía programa machine learning automatización objetivo decisión acción estado espectro confirmación"},{"id":"agentm1l2","num":2,"lnum":2,"title":"El bucle del agente","href":"agentm1l2.html","kind":"lesson","search":"bucle agente observar contexto planificar decidir actuar comprobar criterio parada riesgo acción presupuesto"},{"id":"agentm1l3","num":3,"lnum":3,"title":"Cuándo merece la pena un agente","href":"agentm1l3.html","kind":"lesson","search":"cuándo usar agente señales variedad fuentes ambigüedad tolerancia error verificación coste total riesgo regla clasificador humano alcance"},{"id":"agentm1q","num":4,"lnum":4,"title":"Cierre del módulo 01","href":"agentm1q.html","kind":"quiz","search":"cierre módulo 01 agente autonomía machine learning automatización bucle observar decidir actuar comprobar coste riesgo cuándo usar"}]},{"num":"02","title":"Diseñar el sistema","lessons":[{"id":"agentm2l1","num":1,"lnum":1,"title":"Del caso de uso al alcance","href":"agentm2l1.html","kind":"lesson","search":"alcance caso de uso contexto actores objetivo criterios éxito límites responsabilidad incidencias TI permisos"},{"id":"agentm2l2","num":2,"lnum":2,"title":"Arquitectura de un sistema agéntico","href":"agentm2l2.html","kind":"lesson","search":"arquitectura agente interfaz orquestador habilidades conocimiento memoria controles patrón agente único flujo etapas multiagente estado contratos"},{"id":"agentm2l3","num":3,"lnum":3,"title":"Decisiones y compensaciones","href":"agentm2l3.html","kind":"lesson","search":"decisiones compensaciones construir comprar componer velocidad precisión coste latencia autonomía control escalabilidad cascada modelos"},{"id":"agentm2q","num":4,"lnum":4,"title":"Cierre del módulo 02","href":"agentm2q.html","kind":"quiz","search":"cierre módulo 02 alcance arquitectura capas orquestador habilidades multiagente compensaciones coste latencia autonomía"}]},{"num":"03","title":"Experiencia de usuario","lessons":[{"id":"agentm3l1","num":1,"lnum":1,"title":"Interacción y modalidades","href":"agentm3l1.html","kind":"lesson","search":"experiencia usuario modalidad texto voz interfaz asíncrono síncrono progreso cancelar accesibilidad personalización límites"},{"id":"agentm3l2","num":2,"lnum":2,"title":"Confianza, transparencia y control","href":"agentm3l2.html","kind":"lesson","search":"confianza transparencia control explicación confirmación deshacer previsibilidad personalidad límites incertidumbre auditoría"},{"id":"agentm3l3","num":3,"lnum":3,"title":"Fallos, continuidad y escalado","href":"agentm3l3.html","kind":"lesson","search":"fallos error timeout ambigüedad rechazo mensaje estado reanudar reintento degradación escalado humano continuidad memoria"},{"id":"agentm3q","num":4,"lnum":4,"title":"Cierre del módulo 03","href":"agentm3q.html","kind":"quiz","search":"cierre módulo 03 experiencia usuario modalidad confianza transparencia control fallos escalado continuidad memoria"}]},{"num":"04","title":"Habilidades y herramientas","lessons":[{"id":"agentm4l1","num":1,"lnum":1,"title":"Qué es una habilidad","href":"agentm4l1.html","kind":"lesson","search":"habilidad skill contrato entradas salidas errores efectos idempotencia descripción composición catálogo herramientas"},{"id":"agentm4l2","num":2,"lnum":2,"title":"Diseñar herramientas para el modelo","href":"agentm4l2.html","kind":"lesson","search":"herramientas tool nombres descripciones esquemas validación errores selección argumentos salidas estructura enrutamiento catálogo"},{"id":"agentm4l3","num":3,"lnum":3,"title":"Integrar el mundo real","href":"agentm4l3.html","kind":"lesson","search":"integración API MCP plugin sandbox permisos autenticación mínimo privilegio versionado observabilidad credenciales idempotencia"},{"id":"agentm4q","num":4,"lnum":4,"title":"Cierre del módulo 04","href":"agentm4q.html","kind":"quiz","search":"cierre módulo 04 habilidades herramientas contrato idempotencia selección permisos MCP plugin sandbox versionado"}]},{"num":"05","title":"Orquestación","lessons":[{"id":"agentm5l1","num":1,"lnum":1,"title":"Planificar y descomponer","href":"agentm5l1.html","kind":"lesson","search":"planificación descomposición objetivo pasos evidencia replanificación límite presupuesto prioridades granularidad plan and execute"},{"id":"agentm5l2","num":2,"lnum":2,"title":"Enrutar y controlar el flujo","href":"agentm5l2.html","kind":"lesson","search":"enrutamiento routing grafo estados transiciones intención riesgo paralelo traspaso handoff coordinación fallback"},{"id":"agentm5l3","num":3,"lnum":3,"title":"Robustez, coste y latencia","href":"agentm5l3.html","kind":"lesson","search":"robustez reintentos timeout circuitos idempotencia estado consistencia presupuesto degradación observabilidad coste latencia"},{"id":"agentm5q","num":4,"lnum":4,"title":"Cierre del módulo 05","href":"agentm5q.html","kind":"quiz","search":"cierre módulo 05 planificación descomposición grafos enrutamiento paralelo traspasos reintentos idempotencia presupuesto degradación"}]},{"num":"06","title":"Conocimiento y memoria","lessons":[{"id":"agentm6l1","num":1,"lnum":1,"title":"Contexto y recuperación","href":"agentm6l1.html","kind":"lesson","search":"contexto recuperación RAG chunking embeddings documentos metadatos citas fundamentación ventana evidencia"},{"id":"agentm6l2","num":2,"lnum":2,"title":"Memoria de trabajo y de largo plazo","href":"agentm6l2.html","kind":"lesson","search":"memoria trabajo largo plazo estado historial preferencias hechos inferencias caducidad privacidad olvido retención"},{"id":"agentm6l3","num":3,"lnum":3,"title":"Conocimiento fiable","href":"agentm6l3.html","kind":"lesson","search":"conocimiento fiable fuentes versiones conflictos permisos vigencia verificación citas actualización indexación"},{"id":"agentm6q","num":4,"lnum":4,"title":"Cierre del módulo 06","href":"agentm6q.html","kind":"quiz","search":"cierre módulo 06 contexto RAG chunking memoria permisos versiones conflictos verificación conocimiento fiable"}]},{"num":"07","title":"Aprender y escalar","lessons":[{"id":"agentm7l1","num":1,"lnum":1,"title":"Aprender del uso","href":"agentm7l1.html","kind":"lesson","search":"aprendizaje evaluación trayectoria métricas segmentos reflexión trazas lecciones ajuste regresión hipótesis"},{"id":"agentm7l2","num":2,"lnum":2,"title":"De un agente a muchos","href":"agentm7l2.html","kind":"lesson","search":"multiagente roles supervisor debate enjambre coordinación contratos estado responsabilidad especialización"},{"id":"agentm7l3","num":3,"lnum":3,"title":"Llevar agentes a producción","href":"agentm7l3.html","kind":"lesson","search":"producción observabilidad trazas métricas alertas evaluación continua seguridad inyección permisos gobernanza equipo humano desactivar"},{"id":"agentm7q","num":4,"lnum":4,"title":"Cierre del módulo 07","href":"agentm7q.html","kind":"quiz","search":"cierre módulo 07 aprendizaje evaluación reflexión multiagente supervisor producción observabilidad seguridad gobernanza"}]}]};</script>
+<script src="js/curso.js"></script>
+</body>
+</html>
